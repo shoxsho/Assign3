@@ -1,0 +1,185 @@
+/* NORMALIZING RULES */
+
+* {
+    box-sizing: border-box;
+}
+
+body,
+html {
+    margin: 0;
+    min-height: 100vh;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* BASE STYLING */
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: #222;
+    background: linear-gradient(180deg,
+            #f7f4fa 0%,
+            #f2e0ef 20%,
+            #e3b9d9 40%,
+            #b77cd8 60%,
+            #5b1f96 100%);
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin: 60px auto;
+    width: 90%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.section-label {
+    font-size: 18px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 22px;
+}
+
+/* DIVIDERS */
+
+.divider {
+    width: 100%;
+    height: 8px;
+    margin: 100px auto;
+    background: linear-gradient(90deg,
+            transparent 0%,
+            #ffffffcc 20%,
+            #ffffff 50%,
+            #ffffffcc 80%,
+            transparent 100%);
+    border-radius: 6px;
+}
+
+/* SYNONYM WORD */
+
+.big-hover-word {
+    font-size: 80px;
+    font-weight: 600;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+}
+
+.big-hover-word.fade-out {
+    opacity: 0;
+}
+
+.label {
+    font-size: 14px;
+    opacity: 0.7;
+    margin-top: 10px;
+}
+
+/* CENSORED WORD */
+
+.censored-text {
+    font-size: 22px;
+}
+
+.censored-word {
+    background: black;
+    color: black;
+    padding: 4px 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.censored-word:hover {
+    background: transparent;
+    color: #6a4df5;
+}
+
+.button {
+    margin-top: 20px;
+    padding: 12px 26px;
+    background: #6a4df5;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.2s ease;
+}
+
+.button:hover {
+    background: #5036d4;
+}
+
+/* WORD STACK */
+
+.word-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 380px;
+    margin: auto;
+    text-align: left;
+    font-family: "Roboto", sans-serif;
+}
+
+.word {
+    font-size: 46px;
+    transition: 0.4s ease;
+}
+
+.word.big:hover {
+    font-size: 120px;
+    font-weight: 900;
+}
+
+.word.small:hover {
+    font-size: 24px;
+    font-weight: 200;
+    font-style: italic;
+}
+
+.word.stretch:hover {
+    transform: scaleY(0.6);
+    letter-spacing: 0.3em;
+    transform-origin: top left;
+}
+
+.word.heavyhue {
+    white-space: nowrap;
+}
+
+.word.heavyhue:hover {
+    font-weight: 900;
+    color: #30ffff;
+}
+
+/* LOGO */
+
+
+.hover-logo {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    text-decoration: none;
+    color: #ffffff;
+    z-index: 999;
+    transition: color 0.25s ease, -webkit-text-stroke 0.25s ease;
+}
+
+.hover-logo:hover {
+    color: transparent;
+    -webkit-text-stroke: 2px #ffffff;
+    cursor: pointer;
+}
